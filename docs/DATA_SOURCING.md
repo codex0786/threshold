@@ -236,3 +236,11 @@ Each entry has the page that shows it exists and the date it was read. `python -
 writes `backend/app/data/college_connect.json`, which is committed and served with each college. Threshold
 doesn't host contact between people. Institutes not yet looked up say so and point to their own website.
 Coverage on 29 Nov 2026: 22 institutes (14 IITs, 8 NITs).
+
+## Institute websites (JoSAA institutes)
+
+A JoSAA institute's website comes, in order, from `institutions.yaml` (pilot institutes), from JoSAA's own
+Participating Institutes table (`josaa_institute_websites.yaml`, read 29 Nov 2026), or from the site that published
+the institute's accepted NIRF submission. JoSAA's table filled 69 of the 70 that had none. HNB Garhwal University
+isn't in JoSAA's 2026 table and still has no website on record. Addresses are kept as JoSAA prints them; for
+NIELIT Ropar and Kohima that is NIELIT's main site rather than a centre page.

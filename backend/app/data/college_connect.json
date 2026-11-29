@@ -1,7 +1,31 @@
 {
  "checked": "2026-11-29",
  "institutions": {
+  "iit-bhubaneswar": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=101",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
   "iit-bombay": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=102",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   },
    {
     "kind": "alumni_office",
     "name": "Office of the Dean, Alumni and Corporate Relations",
@@ -25,7 +49,42 @@
     "checked": "2026-11-29"
    }
   ],
+  "iit-mandi": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=103",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   },
+   {
+    "kind": "alumni_office",
+    "name": "Office of the Dean, Resource Generation and Alumni Relations",
+    "url": "https://iitmandi.ac.in/dora/",
+    "for": "alumni",
+    "what": "The institute's alumni office.",
+    "source": "https://iitmandi.ac.in/dora/",
+    "kind_label": "Alumni office",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
   "iit-delhi": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=104",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   },
    {
     "kind": "alumni_office",
     "name": "Office of Alumni Relations",
@@ -38,31 +97,103 @@
     "checked": "2026-11-29"
    }
   ],
-  "iit-madras": [
+  "iit-indore": [
    {
-    "kind": "alumni_office",
-    "name": "Office of Alumni and Corporate Relations",
-    "url": "https://acr.iitm.ac.in/",
-    "for": "alumni",
-    "what": "The institute's link to its alumni. Works with the IIT Madras Alumni Association.",
-    "source": "https://acr.iitm.ac.in/about-us",
-    "kind_label": "Alumni office",
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=105",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iit-kharagpur": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=106",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
     "email": null,
     "checked": "2026-11-29"
    },
    {
-    "kind": "alumni_association",
-    "name": "IIT Madras Alumni Association office",
-    "url": "https://acr.iitm.ac.in/facilities/",
+    "kind": "student_alumni_cell",
+    "name": "Students' Alumni Cell",
+    "url": "https://sac.iitkgp.ac.in/",
+    "for": "admitted",
+    "what": "Student body under the Dean of Alumni Affairs. Runs the Student–Alumni Mentorship Programme and alumni talks on campus.",
+    "source": "https://sac.iitkgp.ac.in/",
+    "kind_label": "Student–alumni cell",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iit-hyderabad": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=107",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   },
+   {
+    "kind": "alumni_office",
+    "name": "Office of Alumni and Corporate Relations",
+    "url": "https://acr.iith.ac.in/",
     "for": "alumni",
-    "what": "The association's campus office. Contact details are on the institute's alumni pages.",
-    "source": "https://acr.iitm.ac.in/facilities/",
-    "kind_label": "Alumni association",
-    "email": "alumni@iitm.ac.in",
+    "what": "The institute's alumni office.",
+    "source": "https://giving.iith.ac.in/who-we-are",
+    "kind_label": "Alumni office",
+    "email": "dean.acr@iith.ac.in",
+    "checked": "2026-11-29"
+   }
+  ],
+  "iit-jodhpur": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=108",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   },
+   {
+    "kind": "alumni_office",
+    "name": "Office of Alumni Affairs",
+    "url": "https://iitj.ac.in/office-of-alumni-affairs/en/Office-of-Alumni-Affairs",
+    "for": "alumni",
+    "what": "The institute's alumni office. It says it helps run student mentorship with alumni.",
+    "source": "https://iitj.ac.in/office-of-alumni-affairs/en/Contact",
+    "kind_label": "Alumni office",
+    "email": "office_alumnirelations@iitj.ac.in",
     "checked": "2026-11-29"
    }
   ],
   "iit-kanpur": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=109",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   },
    {
     "kind": "alumni_association",
     "name": "Alumni Association, IIT Kanpur",
@@ -86,122 +217,53 @@
     "checked": "2026-11-29"
    }
   ],
-  "iit-kharagpur": [
+  "iit-madras": [
    {
-    "kind": "student_alumni_cell",
-    "name": "Students' Alumni Cell",
-    "url": "https://sac.iitkgp.ac.in/",
-    "for": "admitted",
-    "what": "Student body under the Dean of Alumni Affairs. Runs the Student–Alumni Mentorship Programme and alumni talks on campus.",
-    "source": "https://sac.iitkgp.ac.in/",
-    "kind_label": "Student–alumni cell",
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=110",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
     "email": null,
-    "checked": "2026-11-29"
-   }
-  ],
-  "iit-roorkee": [
-   {
-    "kind": "student_alumni_cell",
-    "name": "Institute Alumni Relations Cell",
-    "url": "https://expectations.iitr.ac.in/co-curricular/cultural-groups/institute-alumni-relations-cell",
-    "for": "admitted",
-    "what": "Student body under the Dean of Alumni Relations. Runs a student–alumni mentorship programme and alumni sessions.",
-    "source": "https://expectations.iitr.ac.in/co-curricular/cultural-groups/institute-alumni-relations-cell",
-    "kind_label": "Student–alumni cell",
-    "email": null,
-    "checked": "2026-11-29"
-   }
-  ],
-  "iit-guwahati": [
-   {
-    "kind": "alumni_office",
-    "name": "Office of Alumni and External Relations",
-    "url": "https://www.iitg.ac.in/aer",
-    "for": "alumni",
-    "what": "The institute's alumni office.",
-    "source": "https://www.iitg.ac.in/aer/forms.php",
-    "kind_label": "Alumni office",
-    "email": "alumnioff@iitg.ac.in",
     "checked": "2026-11-29"
    },
    {
-    "kind": "student_alumni_cell",
-    "name": "Student Alumni Interaction Linkage (SAIL)",
-    "url": "https://www.iitg.ac.in/sail/about",
-    "for": "admitted",
-    "what": "Volunteer student cell under the alumni office that links students with alumni.",
-    "source": "https://www.iitg.ac.in/sail/about",
-    "kind_label": "Student–alumni cell",
-    "email": null,
-    "checked": "2026-11-29"
-   }
-  ],
-  "iit-hyderabad": [
-   {
     "kind": "alumni_office",
     "name": "Office of Alumni and Corporate Relations",
-    "url": "https://acr.iith.ac.in/",
+    "url": "https://acr.iitm.ac.in/",
     "for": "alumni",
-    "what": "The institute's alumni office.",
-    "source": "https://giving.iith.ac.in/who-we-are",
-    "kind_label": "Alumni office",
-    "email": "dean.acr@iith.ac.in",
-    "checked": "2026-11-29"
-   }
-  ],
-  "iit-bhu": [
-   {
-    "kind": "alumni_office",
-    "name": "Office of the Dean, Resource and Alumni Affairs",
-    "url": "https://iitbhu.ac.in/dean/dora/objectives",
-    "for": "alumni",
-    "what": "The institute's alumni office. Its newsletters also report on the Student Alumni Interaction Cell.",
-    "source": "https://iitbhu.ac.in/hi/node/39",
-    "kind_label": "Alumni office",
-    "email": "dora@iitbhu.ac.in",
-    "checked": "2026-11-29"
-   }
-  ],
-  "iit-ism-dhanbad": [
-   {
-    "kind": "alumni_office",
-    "name": "Office of International Relations and Alumni Affairs",
-    "url": "https://alumni.iitism.ac.in/AboutUs",
-    "for": "alumni",
-    "what": "The institute's alumni office. It works with the student-run SAIRC and the ISM Alumni Association.",
-    "source": "https://alumni.iitism.ac.in/AboutUs",
+    "what": "The institute's link to its alumni. Works with the IIT Madras Alumni Association.",
+    "source": "https://acr.iitm.ac.in/about-us",
     "kind_label": "Alumni office",
     "email": null,
     "checked": "2026-11-29"
-   }
-  ],
-  "iit-jodhpur": [
+   },
    {
-    "kind": "alumni_office",
-    "name": "Office of Alumni Affairs",
-    "url": "https://iitj.ac.in/office-of-alumni-affairs/en/Office-of-Alumni-Affairs",
+    "kind": "alumni_association",
+    "name": "IIT Madras Alumni Association office",
+    "url": "https://acr.iitm.ac.in/facilities/",
     "for": "alumni",
-    "what": "The institute's alumni office. It says it helps run student mentorship with alumni.",
-    "source": "https://iitj.ac.in/office-of-alumni-affairs/en/Contact",
-    "kind_label": "Alumni office",
-    "email": "office_alumnirelations@iitj.ac.in",
-    "checked": "2026-11-29"
-   }
-  ],
-  "iit-mandi": [
-   {
-    "kind": "alumni_office",
-    "name": "Office of the Dean, Resource Generation and Alumni Relations",
-    "url": "https://iitmandi.ac.in/dora/",
-    "for": "alumni",
-    "what": "The institute's alumni office.",
-    "source": "https://iitmandi.ac.in/dora/",
-    "kind_label": "Alumni office",
-    "email": null,
+    "what": "The association's campus office. Contact details are on the institute's alumni pages.",
+    "source": "https://acr.iitm.ac.in/facilities/",
+    "kind_label": "Alumni association",
+    "email": "alumni@iitm.ac.in",
     "checked": "2026-11-29"
    }
   ],
   "iit-gandhinagar": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=111",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   },
    {
     "kind": "alumni_office",
     "name": "Alumni Relations Office",
@@ -214,7 +276,79 @@
     "checked": "2026-11-29"
    }
   ],
+  "iit-patna": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=112",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iit-roorkee": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=113",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   },
+   {
+    "kind": "student_alumni_cell",
+    "name": "Institute Alumni Relations Cell",
+    "url": "https://expectations.iitr.ac.in/co-curricular/cultural-groups/institute-alumni-relations-cell",
+    "for": "admitted",
+    "what": "Student body under the Dean of Alumni Relations. Runs a student–alumni mentorship programme and alumni sessions.",
+    "source": "https://expectations.iitr.ac.in/co-curricular/cultural-groups/institute-alumni-relations-cell",
+    "kind_label": "Student–alumni cell",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iit-ism-dhanbad": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=114",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   },
+   {
+    "kind": "alumni_office",
+    "name": "Office of International Relations and Alumni Affairs",
+    "url": "https://alumni.iitism.ac.in/AboutUs",
+    "for": "alumni",
+    "what": "The institute's alumni office. It works with the student-run SAIRC and the ISM Alumni Association.",
+    "source": "https://alumni.iitism.ac.in/AboutUs",
+    "kind_label": "Alumni office",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
   "iit-ropar": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=115",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   },
    {
     "kind": "open_house",
     "name": "Open House for JEE applicants",
@@ -238,81 +372,244 @@
     "checked": "2026-11-29"
    }
   ],
-  "nit-tiruchirappalli": [
+  "iit-bhu": [
    {
-    "kind": "alumni_office",
-    "name": "Alumni Institute Interaction Cell (AIIC)",
-    "url": "https://alumni.nitt.edu/",
-    "for": "alumni",
-    "what": "The institute's alumni cell, under the Dean of Institutional Development and Alumni Relations. It invites alumni to mentor students and give guest lectures.",
-    "source": "https://alumni.nitt.edu/about/",
-    "kind_label": "Alumni office",
-    "email": "deanid@nitt.edu",
-    "checked": "2026-11-29"
-   },
-   {
-    "kind": "alumni_association",
-    "name": "RECAL, the NIT Trichy alumni association",
-    "url": "https://www.nittrichyalumni.org/",
-    "for": "alumni",
-    "what": "Named by the institute as its official alumni group.",
-    "source": "https://nitt.edu/students/clubsnassocs/alumni/",
-    "kind_label": "Alumni association",
-    "email": null,
-    "checked": "2026-11-29"
-   }
-  ],
-  "nit-surathkal": [
-   {
-    "kind": "alumni_office",
-    "name": "Office of Alumni Affairs",
-    "url": "https://alumni.nitk.ac.in/",
-    "for": "alumni",
-    "what": "The institute's alumni office. Its site lists student–alumni coordinators, alumni talks and a form for queries.",
-    "source": "https://alumni.nitk.ac.in/events",
-    "kind_label": "Alumni office",
-    "email": "deanaair@nitk.edu.in",
-    "checked": "2026-11-29"
-   }
-  ],
-  "nit-warangal": [
-   {
-    "kind": "alumni_office",
-    "name": "Centre for Alumni Relations",
-    "url": "https://www.nitw.ac.in/alumni1/",
-    "for": "alumni",
-    "what": "The institute's alumni office, run by faculty coordinators.",
-    "source": "https://www.nitw.ac.in/alumni1/",
-    "kind_label": "Alumni office",
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=116",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
     "email": null,
     "checked": "2026-11-29"
    },
    {
-    "kind": "alumni_association",
-    "name": "NIT Warangal Alumni Association (NITWAA)",
-    "url": "https://www.nitwaa.in/",
+    "kind": "alumni_office",
+    "name": "Office of the Dean, Resource and Alumni Affairs",
+    "url": "https://iitbhu.ac.in/dean/dora/objectives",
     "for": "alumni",
-    "what": "The alumni association. The director is its chief patron.",
-    "source": "https://www.nitw.ac.in/alumni1/images/docs/NITWAA-Newsletter-June-2023.pdf",
-    "kind_label": "Alumni association",
+    "what": "The institute's alumni office. Its newsletters also report on the Student Alumni Interaction Cell.",
+    "source": "https://iitbhu.ac.in/hi/node/39",
+    "kind_label": "Alumni office",
+    "email": "dora@iitbhu.ac.in",
+    "checked": "2026-11-29"
+   }
+  ],
+  "iit-guwahati": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=117",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   },
+   {
+    "kind": "alumni_office",
+    "name": "Office of Alumni and External Relations",
+    "url": "https://www.iitg.ac.in/aer",
+    "for": "alumni",
+    "what": "The institute's alumni office.",
+    "source": "https://www.iitg.ac.in/aer/forms.php",
+    "kind_label": "Alumni office",
+    "email": "alumnioff@iitg.ac.in",
+    "checked": "2026-11-29"
+   },
+   {
+    "kind": "student_alumni_cell",
+    "name": "Student Alumni Interaction Linkage (SAIL)",
+    "url": "https://www.iitg.ac.in/sail/about",
+    "for": "admitted",
+    "what": "Volunteer student cell under the alumni office that links students with alumni.",
+    "source": "https://www.iitg.ac.in/sail/about",
+    "kind_label": "Student–alumni cell",
     "email": null,
     "checked": "2026-11-29"
    }
   ],
-  "nit-rourkela": [
+  "iit-bhilai": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=118",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iit-goa": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=119",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iit-palakkad": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=120",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iit-tirupati": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=121",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iit-jammu": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=122",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iit-dharwad": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=123",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iisc-bangalore": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=124",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nit-jalandhar": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=201",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "mnit-jaipur": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=202",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   },
    {
     "kind": "alumni_office",
-    "name": "Alumni, Industry and International Relations",
-    "url": "https://alum.nitrkl.ac.in/",
+    "name": "Office of the Dean, International and Alumni Affairs",
+    "url": "https://alumni.mnit.ac.in/",
     "for": "alumni",
-    "what": "The institute's alumni office, headed by a dean. Works with the NIT Rourkela Alumni Association.",
-    "source": "https://alum.nitrkl.ac.in/FromTheDesk/Dean",
+    "what": "The institute's alumni office. Works with the MNIT Jaipur Alumni Association and a student Alumni Committee (ALCOM).",
+    "source": "https://alumni.mnit.ac.in/Alumni/AboutAwards",
     "kind_label": "Alumni office",
-    "email": "dean_alumni@nitrkl.ac.in",
+    "email": "alumniaffairs@mnit.ac.in",
+    "checked": "2026-11-29"
+   }
+  ],
+  "manit-bhopal": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=203",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "mnnit-allahabad": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=204",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nit-agartala": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=205",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
     "checked": "2026-11-29"
    }
   ],
   "nit-calicut": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=206",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   },
    {
     "kind": "alumni_office",
     "name": "Alumni Relations, Office of the Dean (IACR)",
@@ -336,20 +633,370 @@
     "checked": "2026-11-29"
    }
   ],
-  "mnit-jaipur": [
+  "nit-delhi": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=207",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nit-durgapur": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=208",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nit-goa": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=209",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nit-hamirpur": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=210",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nit-surathkal": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=211",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   },
    {
     "kind": "alumni_office",
-    "name": "Office of the Dean, International and Alumni Affairs",
-    "url": "https://alumni.mnit.ac.in/",
+    "name": "Office of Alumni Affairs",
+    "url": "https://alumni.nitk.ac.in/",
     "for": "alumni",
-    "what": "The institute's alumni office. Works with the MNIT Jaipur Alumni Association and a student Alumni Committee (ALCOM).",
-    "source": "https://alumni.mnit.ac.in/Alumni/AboutAwards",
+    "what": "The institute's alumni office. Its site lists student–alumni coordinators, alumni talks and a form for queries.",
+    "source": "https://alumni.nitk.ac.in/events",
     "kind_label": "Alumni office",
-    "email": "alumniaffairs@mnit.ac.in",
+    "email": "deanaair@nitk.edu.in",
+    "checked": "2026-11-29"
+   }
+  ],
+  "nit-meghalaya": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=212",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nit-nagaland": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=213",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nit-patna": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=214",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nit-puducherry": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=215",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nit-raipur": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=216",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nit-sikkim": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=217",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nit-arunachal": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=218",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nit-jamshedpur": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=219",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nit-kurukshetra": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=220",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nit-manipur": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=221",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nit-mizoram": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=222",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nit-rourkela": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=223",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   },
+   {
+    "kind": "alumni_office",
+    "name": "Alumni, Industry and International Relations",
+    "url": "https://alum.nitrkl.ac.in/",
+    "for": "alumni",
+    "what": "The institute's alumni office, headed by a dean. Works with the NIT Rourkela Alumni Association.",
+    "source": "https://alum.nitrkl.ac.in/FromTheDesk/Dean",
+    "kind_label": "Alumni office",
+    "email": "dean_alumni@nitrkl.ac.in",
+    "checked": "2026-11-29"
+   }
+  ],
+  "nit-silchar": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=224",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nit-srinagar": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=225",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nit-tiruchirappalli": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=226",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   },
+   {
+    "kind": "alumni_office",
+    "name": "Alumni Institute Interaction Cell (AIIC)",
+    "url": "https://alumni.nitt.edu/",
+    "for": "alumni",
+    "what": "The institute's alumni cell, under the Dean of Institutional Development and Alumni Relations. It invites alumni to mentor students and give guest lectures.",
+    "source": "https://alumni.nitt.edu/about/",
+    "kind_label": "Alumni office",
+    "email": "deanid@nitt.edu",
+    "checked": "2026-11-29"
+   },
+   {
+    "kind": "alumni_association",
+    "name": "RECAL, the NIT Trichy alumni association",
+    "url": "https://www.nittrichyalumni.org/",
+    "for": "alumni",
+    "what": "Named by the institute as its official alumni group.",
+    "source": "https://nitt.edu/students/clubsnassocs/alumni/",
+    "kind_label": "Alumni association",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nit-uttarakhand": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=227",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nit-warangal": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=228",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   },
+   {
+    "kind": "alumni_office",
+    "name": "Centre for Alumni Relations",
+    "url": "https://www.nitw.ac.in/alumni1/",
+    "for": "alumni",
+    "what": "The institute's alumni office, run by faculty coordinators.",
+    "source": "https://www.nitw.ac.in/alumni1/",
+    "kind_label": "Alumni office",
+    "email": null,
+    "checked": "2026-11-29"
+   },
+   {
+    "kind": "alumni_association",
+    "name": "NIT Warangal Alumni Association (NITWAA)",
+    "url": "https://www.nitwaa.in/",
+    "for": "alumni",
+    "what": "The alumni association. The director is its chief patron.",
+    "source": "https://www.nitw.ac.in/alumni1/images/docs/NITWAA-Newsletter-June-2023.pdf",
+    "kind_label": "Alumni association",
+    "email": null,
     "checked": "2026-11-29"
    }
   ],
   "svnit-surat": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=229",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   },
    {
     "kind": "alumni_office",
     "name": "Alumni and Resource Generation office",
@@ -363,6 +1010,17 @@
    }
   ],
   "vnit-nagpur": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=230",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   },
    {
     "kind": "mentorship",
     "name": "Industry mentorship programme for students",
@@ -382,6 +1040,1098 @@
     "what": "The association's official alumni network site.",
     "source": "https://vnitalumni.com/",
     "kind_label": "Alumni association",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nit-andhra": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=231",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iiest-shibpur": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=232",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "abv-iiitm-gwalior": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=301",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iiit-kota": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=302",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iiit-guwahati": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=303",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iiit-kalyani": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=304",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iiit-sonepat": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=305",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iiit-una": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=306",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iiit-sri-city": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=307",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iiit-vadodara": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=308",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iiit-allahabad": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=309",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iiitdm-kancheepuram": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=310",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iiitdm-jabalpur": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=311",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iiit-manipur": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=313",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iiit-tiruchirappalli": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=314",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iiit-lucknow": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=315",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iiit-dharwad": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=316",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iiitdm-kurnool": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=317",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iiit-kottayam": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=318",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iiit-ranchi": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=319",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iiit-nagpur": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=320",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iiit-pune": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=321",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iiit-bhagalpur": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=322",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iiit-bhopal": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=323",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iiit-surat": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=324",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iiit-agartala": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=325",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iiit-raichur": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=326",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iiit-vadodara-diu": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=327",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "assam-university": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=401",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "bit-mesra": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=402",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "gkv-haridwar": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=403",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iict-bhadohi": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=404",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iitram-ahmedabad": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=405",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "ggv-bilaspur": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=406",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "jk-iapt-allahabad": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=407",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nielit-aurangabad": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=408",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "niamt-ranchi": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=409",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "sliet-longowal": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=410",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "mizoram-university": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=411",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "tezpur-university": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=412",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "spa-bhopal": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=413",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "spa-delhi": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=414",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "spa-vijayawada": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=415",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "smvdu-katra": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=416",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iiit-naya-raipur": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=420",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "university-of-hyderabad": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=421",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "pec-chandigarh": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=422",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "jnu-delhi": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=423",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iiit-bhubaneswar": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=424",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "cit-kokrajhar": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=425",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "puducherry-tech-university": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=426",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "gkciet-malda": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=427",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "cu-rajasthan": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=428",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "niftem-kundli": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=430",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "niftem-thanjavur": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=431",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nerist-nirjuli": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=432",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iiht-varanasi": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=433",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "csvtu-bhilai": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=434",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "ict-bhubaneswar": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=435",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nehu-shillong": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=436",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "cu-jammu": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=437",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iet-sagar": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=438",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "cu-haryana": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=439",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "bit-deoghar": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=440",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "bit-patna": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=441",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iiht-salem": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=442",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "gati-shakti-vadodara": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=443",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "cu-jharkhand": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=444",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nielit-ropar": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=445",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nielit-patna": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=446",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nielit-ajmer": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=447",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nielit-gorakhpur": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=448",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "rgnau-amethi": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=449",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iust-kashmir": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=450",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "sgsits-indore": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=451",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nittr-bhopal": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=452",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "cu-karnataka": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=453",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nielit-agartala": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=454",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nielit-aizawl": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=455",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nielit-imphal": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=456",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nielit-calicut": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=457",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nielit-kohima": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=458",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nielit-srinagar": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=459",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "cu-punjab": [
+   {
+    "kind": "admissions_contact",
+    "kind_label": "Admissions contact",
+    "name": "Admissions contact, on JoSAA",
+    "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=460",
+    "for": "prospective",
+    "what": "JoSAA's profile of this institute names the official who answers admission questions, with an email and phone number.",
+    "source": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx",
     "email": null,
     "checked": "2026-11-29"
    }

@@ -235,7 +235,7 @@ alumni office, its alumni association, a student–alumni cell under the dean, o
 Each entry has the page that shows it exists and the date it was read. `python -m ingest.college_connect`
 writes `backend/app/data/college_connect.json`, which is committed and served with each college. Threshold
 doesn't host contact between people. Institutes not yet looked up say so and point to their own website.
-Coverage on 29 Nov 2026: 22 institutes (14 IITs, 8 NITs).
+Coverage on 29 Nov 2026: alumni or student channels for 22 institutes (14 IITs, 8 NITs). Every JoSAA institute (138) also links to its JoSAA profile, which names its admissions contact. We link rather than copy it: it names an official, often with a personal phone number, and JoSAA keeps it current.
 
 ## Institute websites (JoSAA institutes)
 

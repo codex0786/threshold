@@ -1,0 +1,201 @@
+# Official ways to reach alumni and current students, per institute. Feeds the "Talk to seniors" section.
+#
+# Rules for an entry:
+# - Only channels the institute runs or formally recognises: its alumni office, its registered alumni
+#   association, a student body that works under the dean of alumni affairs, or an open house it hosts.
+#   No WhatsApp or Telegram groups, no coaching-run "senior connect" services, no individual profiles.
+# - The URL must be on the institute's own domain or the association's own site, and `source` must be a
+#   page we read that shows the channel exists. `checked` is the date we read it.
+# - `for` says who the channel actually serves: "prospective" (open to applicants), "admitted" (students
+#   once they join) or "alumni" (mainly graduates; applicants can still write to the office).
+#
+# Build: python -m ingest.college_connect  (writes backend/app/data/college_connect.json)
+
+kinds:
+  alumni_office: Alumni office
+  alumni_association: Alumni association
+  student_alumni_cell: Student–alumni cell
+  open_house: Open house for applicants
+
+checked: "2026-11-29"
+
+institutions:
+  iit-bombay:
+    - kind: alumni_office
+      name: Office of the Dean, Alumni and Corporate Relations
+      url: https://acr.iitbombay.org/
+      for: alumni
+      what: Runs alumni relations for the institute and works with the IIT Bombay Alumni Association.
+      source: https://acr.iitbombay.org/about/
+    - kind: student_alumni_cell
+      name: Student Alumni Relations Cell (SARC)
+      url: https://acr.iitbombay.org/sarc/
+      for: admitted
+      what: Student-run body in the Dean ACR office. Runs the Alumni Student Mentorship Programme and the Student Alumni Meet.
+      source: https://acr.iitbombay.org/sarc/
+  iit-delhi:
+    - kind: alumni_office
+      name: Office of Alumni Relations
+      url: https://alumni.iitd.ac.in/
+      for: alumni
+      what: The institute's alumni office, helped by student volunteers. Takes enquiries by email or a call-back form.
+      email: alumniaffairs@admin.iitd.ac.in
+      source: https://alumni.iitd.ac.in/contact-us
+  iit-madras:
+    - kind: alumni_office
+      name: Office of Alumni and Corporate Relations
+      url: https://acr.iitm.ac.in/
+      for: alumni
+      what: The institute's link to its alumni. Works with the IIT Madras Alumni Association.
+      source: https://acr.iitm.ac.in/about-us
+    - kind: alumni_association
+      name: IIT Madras Alumni Association office
+      url: https://acr.iitm.ac.in/facilities/
+      for: alumni
+      what: The association's campus office. Contact details are on the institute's alumni pages.
+      email: alumni@iitm.ac.in
+      source: https://acr.iitm.ac.in/facilities/
+  iit-kanpur:
+    - kind: alumni_association
+      name: Alumni Association, IIT Kanpur
+      url: https://iitkalumni.org/
+      for: alumni
+      what: A registered society of the institute's alumni.
+      source: https://iitkalumni.org/constitution/
+    - kind: alumni_office
+      name: Office of the Dean of Resources and Alumni (DoRA)
+      url: https://www.iitk.ac.in/dora/
+      for: alumni
+      what: The institute's alumni office.
+      email: dora_desk@iitk.ac.in
+      source: https://iitk.ac.in/dora/blog/
+  iit-kharagpur:
+    - kind: student_alumni_cell
+      name: Students' Alumni Cell
+      url: https://sac.iitkgp.ac.in/
+      for: admitted
+      what: Student body under the Dean of Alumni Affairs. Runs the Student–Alumni Mentorship Programme and alumni talks on campus.
+      source: https://sac.iitkgp.ac.in/
+  iit-roorkee:
+    - kind: student_alumni_cell
+      name: Institute Alumni Relations Cell
+      url: https://expectations.iitr.ac.in/co-curricular/cultural-groups/institute-alumni-relations-cell
+      for: admitted
+      what: Student body under the Dean of Alumni Relations. Runs a student–alumni mentorship programme and alumni sessions.
+      source: https://expectations.iitr.ac.in/co-curricular/cultural-groups/institute-alumni-relations-cell
+  iit-guwahati:
+    - kind: alumni_office
+      name: Office of Alumni and External Relations
+      url: https://www.iitg.ac.in/aer
+      for: alumni
+      what: The institute's alumni office.
+      email: alumnioff@iitg.ac.in
+      source: https://www.iitg.ac.in/aer/forms.php
+    - kind: student_alumni_cell
+      name: Student Alumni Interaction Linkage (SAIL)
+      url: https://www.iitg.ac.in/sail/about
+      for: admitted
+      what: Volunteer student cell under the alumni office that links students with alumni.
+      source: https://www.iitg.ac.in/sail/about
+  iit-hyderabad:
+    - kind: alumni_office
+      name: Office of Alumni and Corporate Relations
+      url: https://acr.iith.ac.in/
+      for: alumni
+      what: The institute's alumni office.
+      email: dean.acr@iith.ac.in
+      source: https://giving.iith.ac.in/who-we-are
+  iit-bhu:
+    - kind: alumni_office
+      name: Office of the Dean, Resource and Alumni Affairs
+      url: https://iitbhu.ac.in/dean/dora/objectives
+      for: alumni
+      what: The institute's alumni office. Its newsletters also report on the Student Alumni Interaction Cell.
+      email: dora@iitbhu.ac.in
+      source: https://iitbhu.ac.in/hi/node/39
+  iit-ism-dhanbad:
+    - kind: alumni_office
+      name: Office of International Relations and Alumni Affairs
+      url: https://alumni.iitism.ac.in/AboutUs
+      for: alumni
+      what: The institute's alumni office. It works with the student-run SAIRC and the ISM Alumni Association.
+      source: https://alumni.iitism.ac.in/AboutUs
+  iit-jodhpur:
+    - kind: alumni_office
+      name: Office of Alumni Affairs
+      url: https://iitj.ac.in/office-of-alumni-affairs/en/Office-of-Alumni-Affairs
+      for: alumni
+      what: The institute's alumni office. It says it helps run student mentorship with alumni.
+      email: office_alumnirelations@iitj.ac.in
+      source: https://iitj.ac.in/office-of-alumni-affairs/en/Contact
+  iit-mandi:
+    - kind: alumni_office
+      name: Office of the Dean, Resource Generation and Alumni Relations
+      url: https://iitmandi.ac.in/dora/
+      for: alumni
+      what: The institute's alumni office.
+      source: https://iitmandi.ac.in/dora/
+  iit-gandhinagar:
+    - kind: alumni_office
+      name: Alumni Relations Office
+      url: https://alumni.iitgn.ac.in/
+      for: alumni
+      what: The institute's alumni office. Its site lists a Career Support Program and JEE open houses.
+      email: alumnirelations@iitgn.ac.in
+      source: https://alumni.iitgn.ac.in/sitemap
+  iit-ropar:
+    - kind: open_house
+      name: Open House for JEE applicants
+      url: https://iitrpr.ac.in/node/4699
+      for: prospective
+      what: At the 2025 open house the director, deans and JEE chair introduced IIT Ropar and answered applicants' questions. Check the site for this year's date.
+      source: https://iitrpr.ac.in/node/4699
+    - kind: alumni_office
+      name: IIT Ropar Alumni Organization
+      url: https://iitrpr.ac.in/node/836
+      for: alumni
+      what: The institute's alumni body.
+      source: https://iitrpr.ac.in/node/836
+  nit-tiruchirappalli:
+    - kind: alumni_office
+      name: Alumni Institute Interaction Cell (AIIC)
+      url: https://alumni.nitt.edu/
+      for: alumni
+      what: The institute's alumni cell, under the Dean of Institutional Development and Alumni Relations. It invites alumni to mentor students and give guest lectures.
+      email: deanid@nitt.edu
+      source: https://alumni.nitt.edu/about/
+    - kind: alumni_association
+      name: RECAL, the NIT Trichy alumni association
+      url: https://www.nittrichyalumni.org/
+      for: alumni
+      what: Named by the institute as its official alumni group.
+      source: https://nitt.edu/students/clubsnassocs/alumni/
+  nit-surathkal:
+    - kind: alumni_office
+      name: Office of Alumni Affairs
+      url: https://alumni.nitk.ac.in/
+      for: alumni
+      what: The institute's alumni office. Its site lists student–alumni coordinators, alumni talks and a form for queries.
+      email: deanaair@nitk.edu.in
+      source: https://alumni.nitk.ac.in/events
+  nit-warangal:
+    - kind: alumni_office
+      name: Centre for Alumni Relations
+      url: https://www.nitw.ac.in/alumni1/
+      for: alumni
+      what: The institute's alumni office, run by faculty coordinators.
+      source: https://www.nitw.ac.in/alumni1/
+    - kind: alumni_association
+      name: NIT Warangal Alumni Association (NITWAA)
+      url: https://www.nitwaa.in/
+      for: alumni
+      what: The alumni association. The director is its chief patron.
+      source: https://www.nitw.ac.in/alumni1/images/docs/NITWAA-Newsletter-June-2023.pdf
+  nit-rourkela:
+    - kind: alumni_office
+      name: Alumni, Industry and International Relations
+      url: https://alum.nitrkl.ac.in/
+      for: alumni
+      what: The institute's alumni office, headed by a dean. Works with the NIT Rourkela Alumni Association.
+      email: dean_alumni@nitrkl.ac.in
+      source: https://alum.nitrkl.ac.in/FromTheDesk/Dean

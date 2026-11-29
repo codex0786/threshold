@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AcademicBlock } from "@/components/academics";
 import { CareerSections } from "@/components/careers";
+import { ConnectSection } from "@/components/connect";
 import { FeeBlock, NotAvailable, PlacementBlock, RankingLine, Section, VerificationTag } from "@/components/ui";
 import { api, ApiError, type InstitutionDetail, num } from "@/lib/api";
 
@@ -50,6 +51,7 @@ export default async function CollegePage({ params }: { params: Promise<{ slug: 
               </details>
             )}
           </Section>
+          <ConnectSection connect={inst.connect} website={inst.website} name={inst.short_name} />
           <Section title="Institute-wide placements" hint="These cover the whole institute, not a particular branch.">
             <PlacementBlock records={inst.institution_placements} />
           </Section>

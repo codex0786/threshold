@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useParams } from "next/navigation";
 import { type CSSProperties, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { BandBadge, Notice, PageHeader, Skeleton, SourceLink } from "@/components/ui";
+import { ConnectHint } from "@/components/connect";
 import { api, inr, num } from "@/lib/api";
 import {
   CATEGORY_GUIDES, categoryFor, categoryGroups, EXAM_ICONS, type ExamAnswers, type ExamMetric, type ExamOption, type ExamProfile, type ExamRoute, type ExamShortlist, examDefaults, formatFigure,
@@ -303,6 +304,7 @@ function OptionCard({ option, route, figure, labels, index }: { option: ExamOpti
                 {option.institution && <p className="mt-1 text-sm"><Link className="underline" href={`/colleges/${option.institution.slug}`}>See the institute’s figures</Link></p>}
               </div>
             )}
+            <ConnectHint slug={option.institution?.slug} website={profile?.website?.url} />
             <div>
               <h3 className="text-base font-medium">Source</h3>
               {(route.sources ?? [route.document]).slice(0, 4).map((s) => <p key={s.url} className="mt-1"><SourceLink href={s.url} label={s.title} /></p>)}

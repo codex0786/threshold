@@ -84,7 +84,13 @@ export type InstitutionDetail = {
   slug: string; short_name: string; official_name: string; type: string; city: string | null; state: string; website: string | null;
   is_pilot: boolean; location_verification: string; aliases: string[]; rankings: Ranking[]; quota_states: Record<string, string[]>;
   institution_placements: Placement[]; fee: Fee | null; programmes: ProgrammeSummary[]; completeness: { percent: number; fields: Record<string, boolean> }; careers: Careers; academics: Academics | null;
+  connect?: Connect;
 };
+export type ConnectChannel = {
+  kind: "alumni_office" | "alumni_association" | "student_alumni_cell" | "open_house"; kind_label: string; name: string; url: string;
+  for: "prospective" | "admitted" | "alumni"; what: string; email: string | null; source: string; checked: string;
+};
+export type Connect = { status: "listed" | "not_yet"; checked: string; channels: ConnectChannel[] };
 export type ProgrammeDetail = {
   id: number; name: string; degree: string | null; duration_years: number | null; branch_family: string; branch_label: string; required_paper: string;
   institution: InstitutionRef; available_seats: { seat_type: string; quota: string; gender_pool: string }[];

@@ -1,0 +1,316 @@
+{
+ "checked": "2026-11-29",
+ "institutions": {
+  "iit-bombay": [
+   {
+    "kind": "alumni_office",
+    "name": "Office of the Dean, Alumni and Corporate Relations",
+    "url": "https://acr.iitbombay.org/",
+    "for": "alumni",
+    "what": "Runs alumni relations for the institute and works with the IIT Bombay Alumni Association.",
+    "source": "https://acr.iitbombay.org/about/",
+    "kind_label": "Alumni office",
+    "email": null,
+    "checked": "2026-11-29"
+   },
+   {
+    "kind": "student_alumni_cell",
+    "name": "Student Alumni Relations Cell (SARC)",
+    "url": "https://acr.iitbombay.org/sarc/",
+    "for": "admitted",
+    "what": "Student-run body in the Dean ACR office. Runs the Alumni Student Mentorship Programme and the Student Alumni Meet.",
+    "source": "https://acr.iitbombay.org/sarc/",
+    "kind_label": "Student–alumni cell",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iit-delhi": [
+   {
+    "kind": "alumni_office",
+    "name": "Office of Alumni Relations",
+    "url": "https://alumni.iitd.ac.in/",
+    "for": "alumni",
+    "what": "The institute's alumni office, helped by student volunteers. Takes enquiries by email or a call-back form.",
+    "source": "https://alumni.iitd.ac.in/contact-us",
+    "kind_label": "Alumni office",
+    "email": "alumniaffairs@admin.iitd.ac.in",
+    "checked": "2026-11-29"
+   }
+  ],
+  "iit-madras": [
+   {
+    "kind": "alumni_office",
+    "name": "Office of Alumni and Corporate Relations",
+    "url": "https://acr.iitm.ac.in/",
+    "for": "alumni",
+    "what": "The institute's link to its alumni. Works with the IIT Madras Alumni Association.",
+    "source": "https://acr.iitm.ac.in/about-us",
+    "kind_label": "Alumni office",
+    "email": null,
+    "checked": "2026-11-29"
+   },
+   {
+    "kind": "alumni_association",
+    "name": "IIT Madras Alumni Association office",
+    "url": "https://acr.iitm.ac.in/facilities/",
+    "for": "alumni",
+    "what": "The association's campus office. Contact details are on the institute's alumni pages.",
+    "source": "https://acr.iitm.ac.in/facilities/",
+    "kind_label": "Alumni association",
+    "email": "alumni@iitm.ac.in",
+    "checked": "2026-11-29"
+   }
+  ],
+  "iit-kanpur": [
+   {
+    "kind": "alumni_association",
+    "name": "Alumni Association, IIT Kanpur",
+    "url": "https://iitkalumni.org/",
+    "for": "alumni",
+    "what": "A registered society of the institute's alumni.",
+    "source": "https://iitkalumni.org/constitution/",
+    "kind_label": "Alumni association",
+    "email": null,
+    "checked": "2026-11-29"
+   },
+   {
+    "kind": "alumni_office",
+    "name": "Office of the Dean of Resources and Alumni (DoRA)",
+    "url": "https://www.iitk.ac.in/dora/",
+    "for": "alumni",
+    "what": "The institute's alumni office.",
+    "source": "https://iitk.ac.in/dora/blog/",
+    "kind_label": "Alumni office",
+    "email": "dora_desk@iitk.ac.in",
+    "checked": "2026-11-29"
+   }
+  ],
+  "iit-kharagpur": [
+   {
+    "kind": "student_alumni_cell",
+    "name": "Students' Alumni Cell",
+    "url": "https://sac.iitkgp.ac.in/",
+    "for": "admitted",
+    "what": "Student body under the Dean of Alumni Affairs. Runs the Student–Alumni Mentorship Programme and alumni talks on campus.",
+    "source": "https://sac.iitkgp.ac.in/",
+    "kind_label": "Student–alumni cell",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iit-roorkee": [
+   {
+    "kind": "student_alumni_cell",
+    "name": "Institute Alumni Relations Cell",
+    "url": "https://expectations.iitr.ac.in/co-curricular/cultural-groups/institute-alumni-relations-cell",
+    "for": "admitted",
+    "what": "Student body under the Dean of Alumni Relations. Runs a student–alumni mentorship programme and alumni sessions.",
+    "source": "https://expectations.iitr.ac.in/co-curricular/cultural-groups/institute-alumni-relations-cell",
+    "kind_label": "Student–alumni cell",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iit-guwahati": [
+   {
+    "kind": "alumni_office",
+    "name": "Office of Alumni and External Relations",
+    "url": "https://www.iitg.ac.in/aer",
+    "for": "alumni",
+    "what": "The institute's alumni office.",
+    "source": "https://www.iitg.ac.in/aer/forms.php",
+    "kind_label": "Alumni office",
+    "email": "alumnioff@iitg.ac.in",
+    "checked": "2026-11-29"
+   },
+   {
+    "kind": "student_alumni_cell",
+    "name": "Student Alumni Interaction Linkage (SAIL)",
+    "url": "https://www.iitg.ac.in/sail/about",
+    "for": "admitted",
+    "what": "Volunteer student cell under the alumni office that links students with alumni.",
+    "source": "https://www.iitg.ac.in/sail/about",
+    "kind_label": "Student–alumni cell",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iit-hyderabad": [
+   {
+    "kind": "alumni_office",
+    "name": "Office of Alumni and Corporate Relations",
+    "url": "https://acr.iith.ac.in/",
+    "for": "alumni",
+    "what": "The institute's alumni office.",
+    "source": "https://giving.iith.ac.in/who-we-are",
+    "kind_label": "Alumni office",
+    "email": "dean.acr@iith.ac.in",
+    "checked": "2026-11-29"
+   }
+  ],
+  "iit-bhu": [
+   {
+    "kind": "alumni_office",
+    "name": "Office of the Dean, Resource and Alumni Affairs",
+    "url": "https://iitbhu.ac.in/dean/dora/objectives",
+    "for": "alumni",
+    "what": "The institute's alumni office. Its newsletters also report on the Student Alumni Interaction Cell.",
+    "source": "https://iitbhu.ac.in/hi/node/39",
+    "kind_label": "Alumni office",
+    "email": "dora@iitbhu.ac.in",
+    "checked": "2026-11-29"
+   }
+  ],
+  "iit-ism-dhanbad": [
+   {
+    "kind": "alumni_office",
+    "name": "Office of International Relations and Alumni Affairs",
+    "url": "https://alumni.iitism.ac.in/AboutUs",
+    "for": "alumni",
+    "what": "The institute's alumni office. It works with the student-run SAIRC and the ISM Alumni Association.",
+    "source": "https://alumni.iitism.ac.in/AboutUs",
+    "kind_label": "Alumni office",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iit-jodhpur": [
+   {
+    "kind": "alumni_office",
+    "name": "Office of Alumni Affairs",
+    "url": "https://iitj.ac.in/office-of-alumni-affairs/en/Office-of-Alumni-Affairs",
+    "for": "alumni",
+    "what": "The institute's alumni office. It says it helps run student mentorship with alumni.",
+    "source": "https://iitj.ac.in/office-of-alumni-affairs/en/Contact",
+    "kind_label": "Alumni office",
+    "email": "office_alumnirelations@iitj.ac.in",
+    "checked": "2026-11-29"
+   }
+  ],
+  "iit-mandi": [
+   {
+    "kind": "alumni_office",
+    "name": "Office of the Dean, Resource Generation and Alumni Relations",
+    "url": "https://iitmandi.ac.in/dora/",
+    "for": "alumni",
+    "what": "The institute's alumni office.",
+    "source": "https://iitmandi.ac.in/dora/",
+    "kind_label": "Alumni office",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "iit-gandhinagar": [
+   {
+    "kind": "alumni_office",
+    "name": "Alumni Relations Office",
+    "url": "https://alumni.iitgn.ac.in/",
+    "for": "alumni",
+    "what": "The institute's alumni office. Its site lists a Career Support Program and JEE open houses.",
+    "source": "https://alumni.iitgn.ac.in/sitemap",
+    "kind_label": "Alumni office",
+    "email": "alumnirelations@iitgn.ac.in",
+    "checked": "2026-11-29"
+   }
+  ],
+  "iit-ropar": [
+   {
+    "kind": "open_house",
+    "name": "Open House for JEE applicants",
+    "url": "https://iitrpr.ac.in/node/4699",
+    "for": "prospective",
+    "what": "At the 2025 open house the director, deans and JEE chair introduced IIT Ropar and answered applicants' questions. Check the site for this year's date.",
+    "source": "https://iitrpr.ac.in/node/4699",
+    "kind_label": "Open house for applicants",
+    "email": null,
+    "checked": "2026-11-29"
+   },
+   {
+    "kind": "alumni_office",
+    "name": "IIT Ropar Alumni Organization",
+    "url": "https://iitrpr.ac.in/node/836",
+    "for": "alumni",
+    "what": "The institute's alumni body.",
+    "source": "https://iitrpr.ac.in/node/836",
+    "kind_label": "Alumni office",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nit-tiruchirappalli": [
+   {
+    "kind": "alumni_office",
+    "name": "Alumni Institute Interaction Cell (AIIC)",
+    "url": "https://alumni.nitt.edu/",
+    "for": "alumni",
+    "what": "The institute's alumni cell, under the Dean of Institutional Development and Alumni Relations. It invites alumni to mentor students and give guest lectures.",
+    "source": "https://alumni.nitt.edu/about/",
+    "kind_label": "Alumni office",
+    "email": "deanid@nitt.edu",
+    "checked": "2026-11-29"
+   },
+   {
+    "kind": "alumni_association",
+    "name": "RECAL, the NIT Trichy alumni association",
+    "url": "https://www.nittrichyalumni.org/",
+    "for": "alumni",
+    "what": "Named by the institute as its official alumni group.",
+    "source": "https://nitt.edu/students/clubsnassocs/alumni/",
+    "kind_label": "Alumni association",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nit-surathkal": [
+   {
+    "kind": "alumni_office",
+    "name": "Office of Alumni Affairs",
+    "url": "https://alumni.nitk.ac.in/",
+    "for": "alumni",
+    "what": "The institute's alumni office. Its site lists student–alumni coordinators, alumni talks and a form for queries.",
+    "source": "https://alumni.nitk.ac.in/events",
+    "kind_label": "Alumni office",
+    "email": "deanaair@nitk.edu.in",
+    "checked": "2026-11-29"
+   }
+  ],
+  "nit-warangal": [
+   {
+    "kind": "alumni_office",
+    "name": "Centre for Alumni Relations",
+    "url": "https://www.nitw.ac.in/alumni1/",
+    "for": "alumni",
+    "what": "The institute's alumni office, run by faculty coordinators.",
+    "source": "https://www.nitw.ac.in/alumni1/",
+    "kind_label": "Alumni office",
+    "email": null,
+    "checked": "2026-11-29"
+   },
+   {
+    "kind": "alumni_association",
+    "name": "NIT Warangal Alumni Association (NITWAA)",
+    "url": "https://www.nitwaa.in/",
+    "for": "alumni",
+    "what": "The alumni association. The director is its chief patron.",
+    "source": "https://www.nitw.ac.in/alumni1/images/docs/NITWAA-Newsletter-June-2023.pdf",
+    "kind_label": "Alumni association",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "nit-rourkela": [
+   {
+    "kind": "alumni_office",
+    "name": "Alumni, Industry and International Relations",
+    "url": "https://alum.nitrkl.ac.in/",
+    "for": "alumni",
+    "what": "The institute's alumni office, headed by a dean. Works with the NIT Rourkela Alumni Association.",
+    "source": "https://alum.nitrkl.ac.in/FromTheDesk/Dean",
+    "kind_label": "Alumni office",
+    "email": "dean_alumni@nitrkl.ac.in",
+    "checked": "2026-11-29"
+   }
+  ]
+ }
+}

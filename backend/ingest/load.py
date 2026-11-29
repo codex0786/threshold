@@ -23,7 +23,7 @@ from app.models import (
 )
 from app.services.branches import branch_family, campus_of, required_paper
 from app.services.eligibility import exam_for, rank_list_name
-from ingest import nirf_official
+from ingest import josaa_websites, nirf_official
 from ingest.csab_fetch import QUOTAS as CSAB_QUOTAS, SKIPPED_QUOTAS as CSAB_SKIPPED
 from ingest.josaa_parse import RawRow, clean, parse_file, parse_programme, parse_rank
 from ingest.seat_matrix import parse as parse_seat_matrix
@@ -67,6 +67,7 @@ def load_institutions(db: Session) -> tuple[dict[str, Institution], dict[str, In
         with placements.open(newline="") as handle:
             for row in csv.DictReader(handle):
                 websites[row["institution_slug"]] = "https://" + urlsplit(row["source_url"]).netloc
+    josaa_sites = josaa_websites.websites()
     for entry in yaml.safe_load((REGISTRY / "institutions.yaml").read_text()):
         inst = db.scalar(select(Institution).where(Institution.slug == entry["slug"])) or Institution(slug=entry["slug"])
         inst.official_name = clean(entry["names"][0])
@@ -74,8 +75,8 @@ def load_institutions(db: Session) -> tuple[dict[str, Institution], dict[str, In
         inst.institute_type = entry["type"]
         inst.city = entry.get("city")
         inst.state = entry["state"]
-        # Otherwise use the site that published this institute's own accepted NIRF document.
-        inst.website = entry.get("website") or websites.get(entry["slug"])
+        # Otherwise JoSAA's listed website, then the site that published this institute's own accepted NIRF document.
+        inst.website = entry.get("website") or josaa_sites.get(entry["slug"]) or websites.get(entry["slug"])
         inst.is_pilot = bool(entry.get("website"))
         inst.location_verification = "manual_unverified"
         db.add(inst)

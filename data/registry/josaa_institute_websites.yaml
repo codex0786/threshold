@@ -1,0 +1,77 @@
+# Official websites as JoSAA lists them in its Participating Institutes table ("Phone / Fax / Website").
+# Used for institutes whose website isn't otherwise on record. Addresses are copied as printed, with https added
+# where JoSAA gives a bare host.
+source:
+  title: "JoSAA 2026, Participating Institutes"
+  url: https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx
+  checked: "2026-11-29"
+websites:
+  iit-patna: www.iitp.ac.in
+  iit-gandhinagar: www.iitgn.ac.in
+  iit-jammu: https://iitjammu.ac.in
+  iisc-bangalore: https://iisc.ac.in/
+  nit-agartala: www.nita.ac.in
+  nit-delhi: www.nitdelhi.ac.in
+  nit-patna: www.nitp.ac.in
+  nit-sikkim: www.nitsikkim.ac.in
+  nit-arunachal: https://www.nitap.ac.in/
+  nit-manipur: www.nitmanipur.ac.in
+  vnit-nagpur: www.vnit.ac.in
+  iiit-sonepat: www.iiitsonepat.ac.in
+  iiit-una: www.iiitu.ac.in
+  iiit-manipur: www.iiitmanipur.ac.in
+  iiit-tiruchirappalli: www.iiitt.ac.in
+  iiit-lucknow: https://iiitl.ac.in/
+  iiit-pune: https://iiitp.ac.in/
+  iiit-bhopal: www.iiitbhopal.ac.in
+  iiit-surat: http://www.iiitsurat.ac.in
+  iiit-agartala: https://www.iiitagartala.ac.in/
+  iiit-vadodara-diu: http://diu.iiitvadodara.ac.in/
+  assam-university: www.aus.ac.in
+  iict-bhadohi: www.iict.ac.in
+  ggv-bilaspur: https://www.ggu.ac.in/
+  jk-iapt-allahabad: www.allduniv.ac.in
+  nielit-aurangabad: nielit.gov.in/aurangabad
+  niamt-ranchi: www.niamt.ac.in
+  sliet-longowal: www.sliet.ac.in
+  mizoram-university: www.mzu.edu.in
+  spa-bhopal: spabhopal.ac.in
+  spa-delhi: http://spa.ac.in
+  spa-vijayawada: www.spav.ac.in
+  university-of-hyderabad: www.uohyd.ac.in
+  jnu-delhi: http://soe.jnu.ac.in/home
+  iiit-bhubaneswar: www.iiit-bh.ac.in
+  cit-kokrajhar: www.cit.ac.in
+  puducherry-tech-university: www.ptuniv.edu.in
+  gkciet-malda: www.gkciet.ac.in
+  cu-rajasthan: www.curaj.ac.in
+  niftem-kundli: www.niftem.ac.in
+  niftem-thanjavur: http://niftem-t.ac.in/
+  iiht-varanasi: http://www.iihtvaranasi.edu.in/
+  csvtu-bhilai: https://csvtu.ac.in/ew/
+  ict-bhubaneswar: https://iocb.ictmumbai.edu.in/
+  nehu-shillong: https://nehu.ac.in/
+  cu-jammu: https://www.cujammu.ac.in/
+  iet-sagar: https://dhsgsu.edu.in/
+  cu-haryana: https://www.cuh.ac.in
+  bit-deoghar: https://bitmesra.ac.in/4
+  bit-patna: https://bitmesra.ac.in/bitpatna
+  iiht-salem: https://www.iihtsalem.edu.in/
+  gati-shakti-vadodara: https://gsv.ac.in/
+  cu-jharkhand: https://cuj.ac.in/index.php
+  nielit-ropar: https://nielit.gov.in
+  nielit-patna: https://nielit.gov.in/patna/index.php
+  nielit-ajmer: https://nielit.gov.in/ajmer/index.php
+  nielit-gorakhpur: https://nielit.gov.in/gorakhpur/index.php
+  rgnau-amethi: https://www.rgnau.ac.in
+  iust-kashmir: https://www.iust.ac.in/
+  sgsits-indore: https://sgsits.ac.in/
+  nittr-bhopal: www.nitttrbpl.ac.in
+  cu-karnataka: https://www.cuk.ac.in
+  nielit-agartala: https://www.nielit.gov.in/agartala/index.php
+  nielit-aizawl: www.aizawl.nielit.gov.in
+  nielit-imphal: https://www.nielit.gov.in/imphal
+  nielit-calicut: https://www.nielit.gov.in/calicut
+  nielit-kohima: https://nielit.ac.in/
+  nielit-srinagar: https://www.nielit.gov.in/srinagar
+  cu-punjab: https://cup.edu.in

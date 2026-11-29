@@ -29,7 +29,7 @@ REGISTRY = ROOT / "data" / "registry" / "exam_history.yaml"
 SEATS = {"gen": "General seats", "hk": "Kalyana Karnataka (371(J)) seats"}
 ROUNDS = ("round1", "round2", "round3")
 # History uses Rounds 1 and 2 only, so every year is measured the same way: the third list differs by year (an
-# extended round in 2024) and isn't yet available for 2026.
+# extended round in 2024, a provisional list in 2026). Round 3 is still shown as its own list for the latest year.
 HISTORY_ROUNDS = ("round1", "round2")
 # 2024 two-letter course codes that name exactly one 2025-26 course, by that course's squashed name.
 CODES_2024 = {

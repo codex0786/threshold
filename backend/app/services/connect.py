@@ -11,7 +11,7 @@ from functools import lru_cache
 from pathlib import Path
 
 DATA = Path(__file__).resolve().parents[1] / "data" / "college_connect.json"
-ORDER = {"open_house": 0, "student_alumni_cell": 1, "alumni_office": 2, "alumni_association": 3}
+ORDER = {"open_house": 0, "student_alumni_cell": 1, "mentorship": 1, "alumni_office": 2, "alumni_association": 3}
 
 
 @lru_cache(maxsize=1)

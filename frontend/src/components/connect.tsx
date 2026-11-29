@@ -8,7 +8,7 @@ const AUDIENCE: Record<ConnectChannel["for"], { label: string; tone: string }> =
   alumni: { label: "Mainly for graduates. You can still write to the office", tone: "var(--ink-3)" },
 };
 
-const ICON = { open_house: DoorOpen, student_alumni_cell: Users, alumni_office: GraduationCap, alumni_association: GraduationCap };
+const ICON = { open_house: DoorOpen, student_alumni_cell: Users, mentorship: Users, alumni_office: GraduationCap, alumni_association: GraduationCap };
 
 function date(iso: string) {
   return new Date(`${iso}T00:00:00`).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });

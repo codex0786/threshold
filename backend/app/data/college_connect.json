@@ -311,6 +311,80 @@
     "email": "dean_alumni@nitrkl.ac.in",
     "checked": "2026-11-29"
    }
+  ],
+  "nit-calicut": [
+   {
+    "kind": "alumni_office",
+    "name": "Alumni Relations, Office of the Dean (IACR)",
+    "url": "https://nitc.ac.in/alumni-relations",
+    "for": "alumni",
+    "what": "The institute's alumni office, with an associate dean for alumni relations.",
+    "source": "https://nitc.ac.in/alumni-relations",
+    "kind_label": "Alumni office",
+    "email": "ar@nitc.ac.in",
+    "checked": "2026-11-29"
+   },
+   {
+    "kind": "alumni_association",
+    "name": "NIT Calicut Alumni Association (NITCAA)",
+    "url": "https://nitc.ac.in/nitcaa",
+    "for": "alumni",
+    "what": "The institute describes it as its main link with alumni. It has chapters in India and abroad.",
+    "source": "https://nitc.ac.in/nitcaa",
+    "kind_label": "Alumni association",
+    "email": null,
+    "checked": "2026-11-29"
+   }
+  ],
+  "mnit-jaipur": [
+   {
+    "kind": "alumni_office",
+    "name": "Office of the Dean, International and Alumni Affairs",
+    "url": "https://alumni.mnit.ac.in/",
+    "for": "alumni",
+    "what": "The institute's alumni office. Works with the MNIT Jaipur Alumni Association and a student Alumni Committee (ALCOM).",
+    "source": "https://alumni.mnit.ac.in/Alumni/AboutAwards",
+    "kind_label": "Alumni office",
+    "email": "alumniaffairs@mnit.ac.in",
+    "checked": "2026-11-29"
+   }
+  ],
+  "svnit-surat": [
+   {
+    "kind": "alumni_office",
+    "name": "Alumni and Resource Generation office",
+    "url": "https://www.svnit.ac.in/web/alumni/",
+    "for": "alumni",
+    "what": "The institute's alumni office. Works with the SVNIT Alumni Association.",
+    "source": "https://www.svnit.ac.in/Data/Notice/2025/June/DAA%20Notification%20-%202025-Final.pdf",
+    "kind_label": "Alumni office",
+    "email": "dean_arg@svnit.ac.in",
+    "checked": "2026-11-29"
+   }
+  ],
+  "vnit-nagpur": [
+   {
+    "kind": "mentorship",
+    "name": "Industry mentorship programme for students",
+    "url": "https://vnit.ac.in/vnit-launches-industry-mentorship-programme-for-students/",
+    "for": "admitted",
+    "what": "A mentorship programme for VNIT students. The VNIT Alumni Association invites and coordinates the mentors.",
+    "source": "https://vnit.ac.in/vnit-launches-industry-mentorship-programme-for-students/",
+    "kind_label": "Mentorship programme",
+    "email": null,
+    "checked": "2026-11-29"
+   },
+   {
+    "kind": "alumni_association",
+    "name": "VNIT Alumni Association (VNITAA)",
+    "url": "https://vnitalumni.com/",
+    "for": "alumni",
+    "what": "The association's official alumni network site.",
+    "source": "https://vnitalumni.com/",
+    "kind_label": "Alumni association",
+    "email": null,
+    "checked": "2026-11-29"
+   }
   ]
  }
 }

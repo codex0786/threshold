@@ -235,4 +235,4 @@ alumni office, its alumni association, a student–alumni cell under the dean, o
 Each entry has the page that shows it exists and the date it was read. `python -m ingest.college_connect`
 writes `backend/app/data/college_connect.json`, which is committed and served with each college. Threshold
 doesn't host contact between people. Institutes not yet looked up say so and point to their own website.
-Coverage on 29 Nov 2026: 18 institutes (14 IITs, 4 NITs).
+Coverage on 29 Nov 2026: 22 institutes (14 IITs, 8 NITs).

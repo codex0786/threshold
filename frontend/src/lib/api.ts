@@ -87,7 +87,7 @@ export type InstitutionDetail = {
   connect?: Connect;
 };
 export type ConnectChannel = {
-  kind: "alumni_office" | "alumni_association" | "student_alumni_cell" | "open_house"; kind_label: string; name: string; url: string;
+  kind: "alumni_office" | "alumni_association" | "student_alumni_cell" | "mentorship" | "open_house"; kind_label: string; name: string; url: string;
   for: "prospective" | "admitted" | "alumni"; what: string; email: string | null; source: string; checked: string;
 };
 export type Connect = { status: "listed" | "not_yet"; checked: string; channels: ConnectChannel[] };

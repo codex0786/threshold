@@ -10,7 +10,7 @@ from sqlalchemy.orm import Session, joinedload, selectinload
 from app.db import get_db
 from app.models import AcademicSnapshot, CsabCutoff, CutoffRecord, DataSource, FeeRecord, Institution, InstitutionAlias, InstitutionRanking, PlacementRecord, Programme, ResearchOutput, SeatMatrixRecord, SourceDocument
 from app.schemas import STATES, ComparisonRequest, CounsellingRequest, ListBuildRequest, ParentReportRequest, PreferenceListRequest, RankEstimateRequest, RecommendationRequest, RoiRequest, RoundAdviceRequest
-from app.services import academics, assistant, careers, finance, list_builder, preferences, rank_estimate, report, rounds
+from app.services import academics, assistant, careers, connect, finance, list_builder, preferences, rank_estimate, report, rounds
 from app.services import recommend as rec
 from app.services.branches import CAREER_BRANCH_AFFINITY, FAMILY_LABELS
 from app.services.comparison import compare
@@ -147,6 +147,7 @@ def get_institution(slug: str, db: Session = Depends(get_db)) -> dict:
         ],
         "completeness": _institution_completeness(inst, bool(programmes), bool(placements), bool(fees), bool(db.scalar(select(AcademicSnapshot.id).where(AcademicSnapshot.institution_id == inst.id).limit(1)))),
         "careers": careers.career_profile(db, inst.id), "academics": academics.load(db).get(inst.id),
+        "connect": connect.for_institution(inst.slug),
     }
 
 

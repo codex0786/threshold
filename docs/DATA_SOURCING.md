@@ -227,3 +227,12 @@ To load them on the machine that holds `data/raw`: `python -m ingest.fetch_fee_d
 | MNNIT Allahabad, VNIT Nagpur | No official 2026-27 document found by search; aggregator figures only, which aren't used | Institute websites |
 
 Next targets by seats and demand: MNNIT Allahabad, VNIT Nagpur, NIT Durgapur, NIT Silchar, NIT Patna, NIT Jalandhar, IIT Kharagpur, IIT (BHU), IIT (ISM), IIEST Shibpur.
+
+## Talk to seniors (official alumni and student channels)
+
+`data/registry/college_connect.yaml` lists, per institute, only channels the institute runs or recognises: its
+alumni office, its alumni association, a student–alumni cell under the dean, or an open house for applicants.
+Each entry has the page that shows it exists and the date it was read. `python -m ingest.college_connect`
+writes `backend/app/data/college_connect.json`, which is committed and served with each college. Threshold
+doesn't host contact between people. Institutes not yet looked up say so and point to their own website.
+Coverage on 29 Nov 2026: 18 institutes (14 IITs, 4 NITs).

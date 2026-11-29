@@ -226,7 +226,9 @@ To load them on the machine that holds `data/raw`: `python -m ingest.fetch_fee_d
 | NIT Sikkim | Text extraction scrambles the fee labels and the first-semester total doesn't reconcile | nitsikkim.ac.in, B.Tech Fee structure for Academic Year 2026-27 |
 | MNNIT Allahabad, VNIT Nagpur | No official 2026-27 document found by search; aggregator figures only, which aren't used | Institute websites |
 
-Next targets by seats and demand: MNNIT Allahabad, VNIT Nagpur, NIT Durgapur, NIT Silchar, NIT Patna, NIT Jalandhar, IIT Kharagpur, IIT (BHU), IIT (ISM), IIEST Shibpur.
+Batch 2 (29 Nov 2026): NIT Durgapur, from its scanned 2 March 2026 office order, read by eye; both semester totals reconcile.
+
+Next targets by seats and demand: MNNIT Allahabad, VNIT Nagpur, NIT Silchar, NIT Patna, NIT Jalandhar, IIT Kharagpur, IIT (BHU), IIT (ISM), IIEST Shibpur.
 
 ## Talk to seniors (official alumni and student channels)
 

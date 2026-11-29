@@ -1,4 +1,4 @@
-import { ExternalLink, GraduationCap, Mail, ShieldCheck, Users, DoorOpen } from "lucide-react";
+import { DoorOpen, ExternalLink, GraduationCap, Mail, MessageCircleQuestionMark, ShieldCheck, Users } from "lucide-react";
 import type { Connect, ConnectChannel } from "@/lib/api";
 import { Section, SourceLink } from "./ui";
 
@@ -8,7 +8,7 @@ const AUDIENCE: Record<ConnectChannel["for"], { label: string; tone: string }> =
   alumni: { label: "Mainly for graduates. You can still write to the office", tone: "var(--ink-3)" },
 };
 
-const ICON = { open_house: DoorOpen, student_alumni_cell: Users, mentorship: Users, alumni_office: GraduationCap, alumni_association: GraduationCap };
+const ICON = { admissions_contact: MessageCircleQuestionMark, open_house: DoorOpen, student_alumni_cell: Users, mentorship: Users, alumni_office: GraduationCap, alumni_association: GraduationCap };
 
 function date(iso: string) {
   return new Date(`${iso}T00:00:00`).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
@@ -39,11 +39,10 @@ export function ConnectSection({ connect, website, name }: { connect?: Connect; 
   const channels = connect?.channels ?? [];
   return (
     <div id="seniors" className="scroll-mt-24">
-    <Section title="Talk to seniors" hint="Official alumni and student channels only. Threshold doesn’t host chats or pass on anyone’s details.">
-      {channels.length > 0 ? (
-        <ul className="-my-3 divide-y divide-line">{channels.map((c) => <Channel key={c.url + c.name} c={c} />)}</ul>
-      ) : (
-        <p className="text-sm text-ink-2">
+    <Section title="Talk to seniors" hint="Official channels only: admissions, alumni and student bodies. Threshold doesn’t host chats or pass on anyone’s details.">
+      {channels.length > 0 && <ul className="-my-3 divide-y divide-line">{channels.map((c) => <Channel key={c.url + c.name} c={c} />)}</ul>}
+      {connect?.status !== "listed" && (
+        <p className={`text-sm text-ink-2 ${channels.length ? "mt-4 border-t border-line pt-4" : ""}`}>
           We haven’t looked up {name}’s official alumni and student channels yet.
           {website ? <> Look for “Alumni” or “Student affairs” on <a href={website} target="_blank" rel="noreferrer" className="underline underline-offset-2">its official website</a>.</> : " Its own website is the place to look for an alumni office."}
         </p>

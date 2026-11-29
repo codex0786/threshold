@@ -12,6 +12,7 @@
 # Build: python -m ingest.college_connect  (writes backend/app/data/college_connect.json)
 
 kinds:
+  admissions_contact: Admissions contact
   alumni_office: Alumni office
   alumni_association: Alumni association
   student_alumni_cell: Student–alumni cell
